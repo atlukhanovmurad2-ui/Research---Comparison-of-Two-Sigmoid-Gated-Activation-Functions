@@ -1,7 +1,18 @@
-data/
-runs/
-checkpoints/
 __pycache__/
 *.pyc
+
 .venv/
-.DS_Store
+venv/
+.env
+
+
+data/
+
+# SLURM execution logs
+logs/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+.ipynb_checkpoints/
