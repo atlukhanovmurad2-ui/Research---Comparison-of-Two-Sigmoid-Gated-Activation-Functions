@@ -1,0 +1,7 @@
+{
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "device": "cuda",
+  "gpu": "NVIDIA A100 80GB PCIe MIG 2g.20gb",
+  "parameters": 858868
+}

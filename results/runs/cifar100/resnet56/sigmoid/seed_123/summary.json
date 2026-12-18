@@ -1,0 +1,9 @@
+{
+  "gpu_compute_seconds": 1566.8070096755623,
+  "gpu_timed_epochs": 100,
+  "best_epoch": 97,
+  "best_val_accuracy": 0.369,
+  "training_seconds": 2385.504343265202,
+  "completed_epochs": 100,
+  "debug": false
+}

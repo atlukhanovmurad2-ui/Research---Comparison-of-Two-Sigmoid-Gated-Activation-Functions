@@ -1,0 +1,23 @@
+{
+  "epochs": 100,
+  "batch_size": 128,
+  "lr": 0.1,
+  "min_lr": 1e-05,
+  "warmup_epochs": 5,
+  "warmup_lr": 0.01,
+  "momentum": 0.9,
+  "weight_decay": 0.0001,
+  "num_workers": 2,
+  "split_seed": 42,
+  "data_dir": "./data",
+  "output_dir": "./results",
+  "gradient_samples": 5,
+  "deterministic": true,
+  "dataset": "cifar10",
+  "architecture": "resnet20",
+  "activation": "relu",
+  "seed": 42,
+  "device": "cuda",
+  "synthetic": false,
+  "debug": false
+}
